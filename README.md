@@ -27,6 +27,12 @@ Every agent below runs on real work, and each link opens the full write-up with 
 - [Editorial publishing](https://github.com/mrjuliogomez/agentic-deployments/tree/main/deployments/editorial-publishing) researches, writes and publishes Iberian business news every day.
 - [Editorial series](https://github.com/mrjuliogomez/agentic-deployments/tree/main/deployments/editorial-series) publishes a weekly long-form culture essay on three channels from a curated topic queue.
 
+## 🔧 Tools
+
+Small tools I build for my own work, each with its code, in [tools](https://github.com/mrjuliogomez/tools).
+
+- [Price alarms](https://github.com/mrjuliogomez/tools/tree/main/price-alarms) is a Chrome extension that sounds a looping alarm when an asset price crosses a level in the financial market.
+
 ## 🧰 Tech I work with
 
 **GenAI / Models:** ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat&logo=googlecloud&logoColor=white) ![Imagen](https://img.shields.io/badge/Imagen-34A853?style=flat&logo=google&logoColor=white) ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=flat&logo=perplexity&logoColor=white) ![Midjourney](https://img.shields.io/badge/Midjourney-000000?style=flat&logoColor=white) ![OpenArt](https://img.shields.io/badge/OpenArt-6E56CF?style=flat&logoColor=white) ![Bearly](https://img.shields.io/badge/Bearly-333333?style=flat&logoColor=white) ![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
