@@ -31,7 +31,7 @@ Every agent below runs on real work, and each link opens the full write-up with 
 
 Small tools I build for my own work, each with its code, in [tools](https://github.com/mrjuliogomez/tools).
 
-- [Price alarms](https://github.com/mrjuliogomez/tools/tree/main/price-alarms-chrome-extension) is a Chrome extension that sounds a looping alarm when an asset price crosses a level in the financial market.
+- [Price alarms](https://github.com/mrjuliogomez/tools/tree/main/price-alarm-plugin) is a Chrome extension that sounds a looping alarm when an asset price crosses a level in the financial market.
 
 ## 🧰 Tech I work with
 
